@@ -32,7 +32,7 @@ def get_llm_client() -> OpenAI:
     return OpenAI(
         api_key=openrouter_api_key,
         base_url=OPENROUTER_BASE_URL,
-        default_headers={    )
+    )
 
 
 def get_crewai_llm_config() -> dict:
@@ -56,7 +56,7 @@ def get_crewai_llm_config() -> dict:
         "model":    "openrouter/openai/gpt-6-luna",
         "api_key":  openrouter_api_key,
         "base_url": OPENROUTER_BASE_URL,
-        "default_headers": {    }
+    }
 
 
 MODEL = "openai/gpt-6-luna"
